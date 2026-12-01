@@ -4,6 +4,7 @@ Mobile engineer working with **React Native**, **iOS (SwiftUI)** and **Flutter**
 #### 📱 On the App Store
 
 - **[Detent](https://apps.apple.com/app/id6829272946)**: a one-switch lock for iPhone and iPad that only time can open · [website](https://ogphantom.github.io/detent-site/)
+- **[OnDuty](https://apps.apple.com/app/id6840588090)**: an on-call alarm for iPhone that rings through silent mode when your scripts or monitoring call · [website](https://ogphantom.github.io/onduty-site/)
 
 #### 🚧 On the way to the App Store
 
