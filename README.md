@@ -1,6 +1,9 @@
 ### Hi, I'm Nikita 👋
 
 Mobile engineer working with **React Native**, **iOS (SwiftUI)** and **Flutter**, with an **MSc in Artificial Intelligence**
+
+I work AI-native: several **Claude Code** agents in parallel every day, with an independent review before anything ships.
+
 #### 📱 On the App Store
 
 - **[Detent](https://apps.apple.com/app/id6829272946)**: a one-switch lock for iPhone and iPad that only time can open · [website](https://ogphantom.github.io/detent-site/)
